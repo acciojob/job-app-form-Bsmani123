@@ -1,16 +1,82 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
 
 <head>
-	<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 </head>
 
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+    <h1>Job Application Form</h1>
+    <form action="" method="POST">
 
+        <!-- name -->
+        <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="" required>
+        </div>
+
+        <!-- email -->
+
+        <div>
+            <label for="Email">Email</label>
+            <input type="Email" id="Email" name="Email" placeholder="" required>
+        </div>
+
+        <!-- gender -->
+        <div>
+            <span>Gender:</span> <br>
+            <label for="gender">Male</label>
+            <input type="radio" name="gender" id="gender_m" required>
+
+
+            <label for="gender">Female</label>
+            <input type="radio" name="gender" id="gender_f" required>
+        </div>
+
+        <div>
+            <label for="laptop">laptop Brands</label>
+
+            <select name="laptop" id="laptop">
+                <option value="hp">hp</option>
+                <option value="Dell">Dell</option>
+                <option value="lenova">lenova</option>
+                <option value="acer">acer</option>
+            </select>
+
+            <!-- age -->
+            <div>
+                <label for="age">Age</label>
+                <input type="number" name="age" id="age" required>
+            </div>
+
+            <!-- DOB -->
+
+            <div>
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <!-- password -->
+        </div>
+        <label for="password">password</label>
+        <input type="password" id="password" name="password" required>
+        <!-- portfolio -->
+        <div>
+            <label for="portfolio">Portfolio</label>
+            <input type="url" name="portfolio" id="portfolio">
+        </div>
+
+
+
+
+        <div>
+            <button type="submit" id="submit">Submit</button>
+
+        </div>
+
+    </form>
 </body>
 
 </html>
